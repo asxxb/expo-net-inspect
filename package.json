@@ -1,0 +1,41 @@
+{
+  "name": "expo-net-inspect",
+  "version": "1.0.0",
+  "description": "Plug-and-play real-time network inspector for Expo apps — intercepts fetch & XHR, streams to a live browser dashboard.",
+  "license": "MIT",
+  "author": "aseeb",
+  "main": "interceptor.js",
+  "bin": {
+    "expo-net-inspect": "bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "interceptor.js",
+    "README.md"
+  ],
+  "keywords": [
+    "expo",
+    "react-native",
+    "network",
+    "inspector",
+    "debugger",
+    "fetch",
+    "xhr",
+    "devtools"
+  ],
+  "engines": {
+    "node": ">=16"
+  },
+  "dependencies": {
+    "ws": "^8.20.0"
+  },
+  "peerDependencies": {
+    "expo": ">=49"
+  },
+  "peerDependenciesMeta": {
+    "expo": {
+      "optional": true
+    }
+  }
+}
